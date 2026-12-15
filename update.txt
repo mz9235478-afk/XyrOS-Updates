@@ -1,5 +1,6 @@
 version=1.4.3
-url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img
+url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
+encoding=base64
 size=1249800
 fnv1a=72c7809d
 notes=XyrOS v1.4.3 - cool 15s boot screen, .xapp apps, update function
