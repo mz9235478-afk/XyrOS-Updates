@@ -1,6 +1,6 @@
-version=1.6
+version=1.7
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
 size=1418448
-fnv1a=e1daf7cc
-notes=XyrOS v1.6 - Mouse flicker/lag fix (cached cursor sprite, coalesced events), Lucide flat line icons (ISC), Settings Credits page
+fnv1a=d360ccf5
+notes=XyrOS v1.7 - Same as final v1.6, re-released as v1.7 - fixes online update size mismatch
