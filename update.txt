@@ -1,6 +1,6 @@
-version=1.5.1
+version=1.5.2
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1363352
-fnv1a=60fb454a
-notes=XyrOS v1.5.1 - Task Manager back, Settings User password change/create, login screen, fast setup, Caps Lock, system files hidden
+size=1364800
+fnv1a=a176c031
+notes=XyrOS v1.5.2 - Bluetooth freeze fix: non-blocking scan, tab-switch cancel, 45s watchdog, shorter phases
