@@ -1,6 +1,6 @@
-version=1.5.2
+version=1.5.3
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1367728
-fnv1a=20da63e8
-notes=XyrOS v1.5.2 - Bluetooth freeze fix + text-overflow fix: text wraps/ellipsis, clipped to window
+size=1377120
+fnv1a=1b08642f
+notes=XyrOS v1.5.3 - Material icons + Wi-Fi fan, animated Waterfall/Snow wallpapers, anti-lag games, Files/Desktop cleanup, Task Manager processes with quit warning, storage fix, glass taskbar
