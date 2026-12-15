@@ -1,6 +1,6 @@
-version=1.5.3
+version=1.6
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1377120
-fnv1a=1b08642f
-notes=XyrOS v1.5.3 - Material icons + Wi-Fi fan, animated Waterfall/Snow wallpapers, anti-lag games, Files/Desktop cleanup, Task Manager processes with quit warning, storage fix, glass taskbar
+size=1380712
+fnv1a=a09f5257
+notes=XyrOS v1.6 - Modern AA cursor with shadow+hover ring, cooler glass app icons, static Waterfall/Snow art (no animated backgrounds), modern UI polish, funny bluescreen
