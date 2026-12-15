@@ -1,6 +1,6 @@
-version=1.4.8
+version=1.4.9
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1278128
-fnv1a=d1f29aab
-notes=XyrOS v1.4.8 - Wi-Fi via WIFI.TXT text file on SD card
+size=1344224
+fnv1a=71781e77
+notes=XyrOS v1.4.9 - Graphical browser: colors, headings, links, lists, tables, PNG/JPEG/BMP images
