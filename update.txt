@@ -1,6 +1,6 @@
-version=1.4.7
+version=1.4.8
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1273240
-fnv1a=75bfedc6
-notes=XyrOS v1.4.7 - Wi-Fi scan list, visible password, clear Wi-Fi errors
+size=1278128
+fnv1a=d1f29aab
+notes=XyrOS v1.4.8 - Wi-Fi via WIFI.TXT text file on SD card
