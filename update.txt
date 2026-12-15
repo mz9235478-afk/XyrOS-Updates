@@ -1,6 +1,6 @@
 version=1.6
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1380712
-fnv1a=a09f5257
-notes=XyrOS v1.6 - Modern AA cursor with shadow+hover ring, cooler glass app icons, static Waterfall/Snow art (no animated backgrounds), modern UI polish, funny bluescreen
+size=1383704
+fnv1a=486de036
+notes=XyrOS v1.6 - No rainbow splash (disable_splash), RAM manager process with low-memory app shutdown, glitch before crash, serious bluescreen with stop codes, locked update server URL
