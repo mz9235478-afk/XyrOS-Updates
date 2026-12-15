@@ -1,6 +1,6 @@
 version=1.5.2
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1364800
-fnv1a=a176c031
-notes=XyrOS v1.5.2 - Bluetooth freeze fix: non-blocking scan, tab-switch cancel, 45s watchdog, shorter phases
+size=1367728
+fnv1a=20da63e8
+notes=XyrOS v1.5.2 - Bluetooth freeze fix + text-overflow fix: text wraps/ellipsis, clipped to window
