@@ -1,6 +1,6 @@
 version=1.6
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1385832
-fnv1a=6dac832e
-notes=XyrOS v1.6 - No rainbow splash (disable_splash), online update also replaces config.txt (user lines kept, CONFIG.OLD backup), RAM manager process with low-memory app shutdown, glitch before crash, serious bluescreen with stop codes, locked update server URL
+size=1418448
+fnv1a=e1daf7cc
+notes=XyrOS v1.6 - Mouse flicker/lag fix (cached cursor sprite, coalesced events), Lucide flat line icons (ISC), Settings Credits page
