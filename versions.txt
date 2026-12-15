@@ -1,29 +1,16 @@
 # XyrOS versions - pick one in Settings > Update
-
+version=2|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-2.img.b64|encoding=base64|size=1423368|fnv1a=30dbcb17|notes=Anti-lag: cached background, dirty-rect drag, fast blending, adaptive mouse polling
 version=1.9|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.9.img.b64|encoding=base64|size=1418872|fnv1a=7fe79a11|notes=Task Manager icon (black, blue bars, cyan pulse) + simple gray cursor with thick black outline
-
 version=1.8|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.8.img.b64|encoding=base64|size=1418760|fnv1a=2463b517|notes=New dock taskbar, mouse lag fix, glitch effect removed
-
 version=1.7|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.7.img.b64|encoding=base64|size=1418448|fnv1a=d360ccf5|notes=Same as final v1.6, re-released as v1.7 - fixes online update size mismatch
-
 version=1.6|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.6.img.b64|encoding=base64|size=1418448|fnv1a=e1daf7cc|notes=Mouse flicker/lag fix (cached cursor sprite, coalesced events), Lucide flat line icons (ISC), Settings Credits page
-
 version=1.5.3|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.5.3.img.b64|encoding=base64|size=1377120|fnv1a=1b08642f|notes=Material icons + Wi-Fi fan, animated Waterfall/Snow wallpapers, anti-lag games, Files/Desktop cleanup, Task Manager processes with quit warning, storage fix, glass taskbar
-
 version=1.5.2|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.5.2.img.b64|encoding=base64|size=1367728|fnv1a=20da63e8|notes=Bluetooth freeze fix + text-overflow fix: text wraps/ellipsis, clipped to window
-
 version=1.5.1|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.5.1.img.b64|encoding=base64|size=1363352|fnv1a=60fb454a|notes=Task Manager back, Settings User password change/create, login screen, fast setup, Caps Lock, system files hidden
-
 version=1.5.0|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.5.0.img.b64|encoding=base64|size=1357680|fnv1a=fadb475f|notes=Smooth AA graphics + setup wizard (user/theme/password), min/max windows, right-click menu, DuckDuckGo search, new Start menu, hidden system apps, 4 new games (Blocks/Breakout/Mines/Flappy), Snake wraps, auto-scan Wi-Fi/Bluetooth/Update, Bluetooth discovery fix
-
 version=1.4.9|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.4.9.img.b64|encoding=base64|size=1344224|fnv1a=71781e77|notes=Graphical browser: colors, headings, links, lists, tables, PNG/JPEG/BMP images
-
 version=1.4.8|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.4.8.img.b64|encoding=base64|size=1278128|fnv1a=d1f29aab|notes=Wi-Fi via WIFI.TXT text file on SD card
-
 version=1.4.7|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.4.7.img.b64|encoding=base64|size=1273240|fnv1a=75bfedc6|notes=Wi-Fi scan list, visible password, clear Wi-Fi errors
-
 version=1.4.6|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.4.6.img.b64|encoding=base64|size=1264760|fnv1a=e79ed899|notes=CPU + RAM in Task Manager, version list, auto-update on shutdown, clean desktop
-
 version=1.4.5|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.4.5.img.b64|encoding=base64|size=1257200|fnv1a=d3e7620e|notes=Movable app icons, Settings storage, Task Manager
-
 version=1.4.4|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.4.4.img.b64|encoding=base64|size=1251320|fnv1a=f3f09bec|notes=Base64 update from GitHub repo
