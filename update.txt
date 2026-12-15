@@ -1,6 +1,6 @@
-version=1.7
+version=1.8
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1418448
-fnv1a=d360ccf5
-notes=XyrOS v1.7 - Same as final v1.6, re-released as v1.7 - fixes online update size mismatch
+size=1418760
+fnv1a=2463b517
+notes=XyrOS v1.8 - New dock taskbar, mouse lag fix, glitch effect removed
