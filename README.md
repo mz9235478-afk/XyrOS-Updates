@@ -2,4 +2,6 @@
 
 Official updates for XyrOS, a bare-metal OS for Raspberry Pi Zero WH.
 
-XyrOS checks `update.txt` in this repository and downloads `kernel.img`.
+XyrOS checks `versions.txt` (version list, pick one in
+Settings > Update) and `update.txt` (latest, for older versions)
+in this repository and downloads the selected `kernel-<version>.img.b64`.
