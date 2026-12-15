@@ -1,6 +1,6 @@
-version=1.4.6
+version=1.4.7
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1264760
-fnv1a=e79ed899
-notes=XyrOS v1.4.6 - CPU/RAM Task Manager, version list, auto-update
+size=1273240
+fnv1a=75bfedc6
+notes=XyrOS v1.4.7 - Wi-Fi scan list, visible password, clear Wi-Fi errors
