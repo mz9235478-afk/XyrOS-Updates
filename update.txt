@@ -1,6 +1,6 @@
-version=1.5.0
+version=1.5.1
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1357680
-fnv1a=fadb475f
-notes=XyrOS v1.5.0 - Smooth AA graphics + setup wizard (user/theme/password), min/max windows, right-click menu, DuckDuckGo search, new Start menu, hidden system apps, 4 new games (Blocks/Breakout/Mines/Flappy), Snake wraps, auto-scan Wi-Fi/Bluetooth/Update, Bluetooth discovery fix
+size=1363352
+fnv1a=60fb454a
+notes=XyrOS v1.5.1 - Task Manager back, Settings User password change/create, login screen, fast setup, Caps Lock, system files hidden
