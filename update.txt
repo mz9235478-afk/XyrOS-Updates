@@ -1,6 +1,6 @@
-version=1.4.5
+version=1.4.6
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1257200
-fnv1a=d3e7620e
-notes=XyrOS v1.4.5 - movable app icons, Settings storage, Task Manager
+size=1264760
+fnv1a=e79ed899
+notes=XyrOS v1.4.6 - CPU/RAM Task Manager, version list, auto-update
