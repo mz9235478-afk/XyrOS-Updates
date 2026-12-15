@@ -1,4 +1,5 @@
 # XyrOS versions - pick one in Settings > Update
+version=1.4.9|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.4.9.img.b64|encoding=base64|size=1344224|fnv1a=71781e77|notes=Graphical browser: colors, headings, links, lists, tables, PNG/JPEG/BMP images
 version=1.4.8|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.4.8.img.b64|encoding=base64|size=1278128|fnv1a=d1f29aab|notes=Wi-Fi via WIFI.TXT text file on SD card
 version=1.4.7|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.4.7.img.b64|encoding=base64|size=1273240|fnv1a=75bfedc6|notes=Wi-Fi scan list, visible password, clear Wi-Fi errors
 version=1.4.6|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.4.6.img.b64|encoding=base64|size=1264760|fnv1a=e79ed899|notes=CPU + RAM in Task Manager, version list, auto-update on shutdown, clean desktop
