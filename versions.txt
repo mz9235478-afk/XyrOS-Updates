@@ -1,4 +1,5 @@
 # XyrOS versions - pick one in Settings > Update
+version=1.7|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.7.img.b64|encoding=base64|size=1418448|fnv1a=d360ccf5|notes=Same as final v1.6, re-released as v1.7 - fixes online update size mismatch
 version=1.6|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.6.img.b64|encoding=base64|size=1418448|fnv1a=e1daf7cc|notes=Mouse flicker/lag fix (cached cursor sprite, coalesced events), Lucide flat line icons (ISC), Settings Credits page
 version=1.5.3|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.5.3.img.b64|encoding=base64|size=1377120|fnv1a=1b08642f|notes=Material icons + Wi-Fi fan, animated Waterfall/Snow wallpapers, anti-lag games, Files/Desktop cleanup, Task Manager processes with quit warning, storage fix, glass taskbar
 version=1.5.2|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.5.2.img.b64|encoding=base64|size=1367728|fnv1a=20da63e8|notes=Bluetooth freeze fix + text-overflow fix: text wraps/ellipsis, clipped to window
