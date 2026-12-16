@@ -1,4 +1,5 @@
 # XyrOS versions - pick one in Settings > Update
+version=2.2|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-2.2.img.b64|encoding=base64|size=1488344|fnv1a=a817a7a1|notes=Flicker fix: hdmi_drive removed from config.txt (DVI monitors), full-redraw guard
 version=2.1|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-2.1.img.b64|encoding=base64|size=1487776|fnv1a=7e39809e|notes=SSH login over Wi-Fi, Bluetooth tab removed, HDMI sound, Windows taskbar+search, logo-only icons, new Task Manager, AI Chat (own key via Settings/AI.TXT groq/gemini/openrouter/openai, history on SD), browser chunked fix, anti-lag drag/games
 version=2|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-2.img.b64|encoding=base64|size=1423368|fnv1a=30dbcb17|notes=Anti-lag: cached background, dirty-rect drag, fast blending, adaptive mouse polling
 version=1.9|url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel-1.9.img.b64|encoding=base64|size=1418872|fnv1a=7fe79a11|notes=Task Manager icon (black, blue bars, cyan pulse) + simple gray cursor with thick black outline
