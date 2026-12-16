@@ -1,6 +1,6 @@
-version=2.1
+version=2.2
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1487776
-fnv1a=7e39809e
-notes=XyrOS v2.1 - SSH login over Wi-Fi, Bluetooth tab removed, HDMI sound, Windows taskbar+search, logo-only icons, new Task Manager, AI Chat (own key via Settings/AI.TXT groq/gemini/openrouter/openai, history on SD), browser chunked fix, anti-lag drag/games
+size=1488344
+fnv1a=a817a7a1
+notes=XyrOS v2.2 - flicker fix: hdmi_drive removed from config.txt (DVI monitors), full-redraw guard, background state changes no longer force full redraw
