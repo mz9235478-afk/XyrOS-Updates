@@ -1,6 +1,6 @@
-version=2.5
+version=2.6
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1618544
-fnv1a=8ebfba1c
-notes=XyrOS v2.5 - AI streaming (live text, thinking status, max_tokens setting/AI.TXT default 300), Settings > Layout (taskbar top/bottom, icon size, grid/list, window corners), German umlauts in font+keyboard+notes/AI/browser/search, new cursor, Mountain Lake photo wallpaper, browser history/back/forward/reload + loading bar + italic/mono/h3 CSS
+size=1647360
+fnv1a=33b78b1a
+notes=XyrOS v2.6 - Update log before Install, new icons, more right-click menus, Start username/Settings/weather, taskbar date/volume/CPU/weather + Wi-Fi switch, Snake NPC bots 5 foods, Plane replaces Flappy, Notes/Paint save warnings, API key never shown, storage card vs partition, browser bookmarks, Cursor Studio (draw cursor, undo/redo/reset, persistent), Paint colours/ruler/undo/redo, AI Chat photo attach (vision)
