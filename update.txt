@@ -1,6 +1,6 @@
-version=2.4
+version=2.5
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1494328
-fnv1a=ca1a6975
-notes=XyrOS v2.4 - Anti-lag overhaul: GUI loop pacing (1 ms input poll, yield at most every 6 ms instead of per mouse poll, no 10 ms idle sleep), desktop-layer cache (bg+icons+files+taskbar restored, windows live), faster icons/rounded rects/circles/lines, window shadow strips, game interior fast path ~60/s, redraw coalescing 12 ms, auto-update check delayed 25 s after boot
+size=1618544
+fnv1a=8ebfba1c
+notes=XyrOS v2.5 - AI streaming (live text, thinking status, max_tokens setting/AI.TXT default 300), Settings > Layout (taskbar top/bottom, icon size, grid/list, window corners), German umlauts in font+keyboard+notes/AI/browser/search, new cursor, Mountain Lake photo wallpaper, browser history/back/forward/reload + loading bar + italic/mono/h3 CSS
