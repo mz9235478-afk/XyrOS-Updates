@@ -1,6 +1,6 @@
-version=2.2
+version=2.3
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1488344
-fnv1a=a817a7a1
-notes=XyrOS v2.2 - flicker fix: hdmi_drive removed from config.txt (DVI monitors), full-redraw guard, background state changes no longer force full redraw
+size=1490600
+fnv1a=54736014
+notes=XyrOS v2.3 - Groq AI fix: default llama-3.1-8b-instant + automatic model fallback on HTTP 404; clock/NTP fix: saved time seeds clock so Update/HTTPS work before NTP sync, NTP quick retry on several servers; flicker: hdmi_drive stripped for good (v2.1 rewrote it at boot), HDMI sound only on test, never at boot
