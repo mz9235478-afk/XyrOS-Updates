@@ -1,6 +1,6 @@
-version=2.3
+version=2.4
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1490600
-fnv1a=54736014
-notes=XyrOS v2.3 - Groq AI fix: default llama-3.1-8b-instant + automatic model fallback on HTTP 404; clock/NTP fix: saved time seeds clock so Update/HTTPS work before NTP sync, NTP quick retry on several servers; flicker: hdmi_drive stripped for good (v2.1 rewrote it at boot), HDMI sound only on test, never at boot
+size=1494328
+fnv1a=ca1a6975
+notes=XyrOS v2.4 - Anti-lag overhaul: GUI loop pacing (1 ms input poll, yield at most every 6 ms instead of per mouse poll, no 10 ms idle sleep), desktop-layer cache (bg+icons+files+taskbar restored, windows live), faster icons/rounded rects/circles/lines, window shadow strips, game interior fast path ~60/s, redraw coalescing 12 ms, auto-update check delayed 25 s after boot
