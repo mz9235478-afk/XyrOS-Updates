@@ -1,6 +1,6 @@
-version=2.6
+version=2.7
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1647360
-fnv1a=33b78b1a
-notes=XyrOS v2.6 - Update log before Install, new icons, more right-click menus, Start username/Settings/weather, taskbar date/volume/CPU/weather + Wi-Fi switch, Snake NPC bots 5 foods, Plane replaces Flappy, Notes/Paint save warnings, API key never shown, storage card vs partition, browser bookmarks, Cursor Studio (draw cursor, undo/redo/reset, persistent), Paint colours/ruler/undo/redo, AI Chat photo attach (vision)
+size=1676760
+fnv1a=08553a46
+notes=XyrOS v2.7 - Small redesign + better Settings, cursor lines bug fixed, Clock weather, lockscreen background/time/date then click for password, Terminal back with 332 commands (echo/color/app/time/set/update + help), fullscreen no black bars, AI STOP force-stop, paintings no longer sent to AI, PNG Converter app (Paint to PNG), better Files viewer
