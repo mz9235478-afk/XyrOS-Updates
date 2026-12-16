@@ -1,6 +1,6 @@
-version=2
+version=2.1
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1423368
-fnv1a=30dbcb17
-notes=XyrOS v2 - Anti-lag: cached background, dirty-rect drag redraw/present, fast blending, adaptive mouse polling
+size=1487776
+fnv1a=7e39809e
+notes=XyrOS v2.1 - SSH login over Wi-Fi, Bluetooth tab removed, HDMI sound, Windows taskbar+search, logo-only icons, new Task Manager, AI Chat (own key via Settings/AI.TXT groq/gemini/openrouter/openai, history on SD), browser chunked fix, anti-lag drag/games
