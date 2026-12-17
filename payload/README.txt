@@ -1,7 +1,16 @@
-XyrOS v2.9 - bare-metal OS for Raspberry Pi Zero WH
+XyrOS v3 - bare-metal OS for Raspberry Pi Zero WH
 Copy ALL files and folders (including overlays/ and firmware/) to the
 root of a FAT32 SD card. Keep XYROS.CFG / TERMINAL.TXT / PAINTn.RAW
 to keep your settings and paintings.
+New in v3 (bug fix from the v2.9 hardware test):
+- XyrDrop download fixed for real: tapping a file on the
+  phone no longer shows an empty "Not shared." page. The
+  file name was corrupted inside XyrOS before the safety
+  check; now it arrives exactly as listed. APPS folder
+  files download too; spaces/umlauts in names work.
+  Refused (system/secret) files explain why and link
+  back to the list; the app shows the exact refused name.
+- Mouse + Flight Radar unchanged from v2.9 (both good).
 New in v2.9 (bug fixes from the v2.8 hardware test):
 - XyrDrop fixed: phone downloads/uploads work again
   (faster server start, no lost connections, correct
