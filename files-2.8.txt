@@ -1,0 +1,7 @@
+# XyrOS v2.8 new/changed files - path|url|size|fnv1a|mode
+README.txt|https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/payload/README.txt|27662|5e181503|always
+XAPP-README.txt|https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/payload/XAPP-README.txt|1991|a364e15b|always
+WHATSNEW.TXT|https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/payload/WHATSNEW.TXT|895|4f3566c4|always
+AI.TXT|https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/payload/AI.TXT|969|be83b311|missing
+WIFI.TXT|https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/payload/WIFI.TXT|697|8da01999|missing
+APPS/STUDIO1.XAPP|https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/payload/APPS/STUDIO1.XAPP|268|4b09668e|missing

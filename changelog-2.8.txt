@@ -1,0 +1,22 @@
+XyrOS v2.8 - What's new
+9 new features in one big update!
+- XyrDrop: send files phone/PC <-> Pi over Wi-Fi,
+  QR code + PIN, secrets never shared.
+- Flight Radar: live planes near you (adsb.fi).
+- XyrStudio: write your own .xapp apps, templates,
+  Open/Save/Save as/Run, unsaved warning.
+- Screenshot (Print Screen) + Gallery app,
+  set a screenshot/photo as wallpaper.
+- Quick Settings + notifications: tap the clock.
+- Calendar + timer + alarm, next event on
+  lockscreen and desktop widget.
+- Windows snap to left/right edge, Alt-Tab.
+- Desktop widgets: clock, weather, CPU/RAM,
+  sticky note, next event. Drag to move.
+- XyrChat: chat with other XyrOS devices
+  in your Wi-Fi, no account needed.
+- Update log fixed: it really shows now,
+  scrollable, before Download/Install.
+- Updates also install new files, not only
+  the kernel. Your data is never overwritten.
+Have fun with XyrOS v2.8!
