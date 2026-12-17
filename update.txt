@@ -1,8 +1,8 @@
-version=3
+version=3.1
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1794944
-fnv1a=0640eb7c
-files=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/files-3.txt
-changelog=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/changelog-3.txt
-notes=Bug fix: XyrDrop download fixed (file name was corrupted inside XyrOS, phone got "Not shared.") - listed files incl. APPS download now, refusal page explains why; mouse + Flight Radar unchanged from v2.9
+size=1797216
+fnv1a=271ee4c8
+files=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/files-3.1.txt
+changelog=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/changelog-3.1.txt
+notes=New App Store app: salinewin.exe GDI effect simulator (harmless simulation, epilepsy warning + fake admin prompt, hold Esc or reboot to exit, nothing is changed); mouse/XyrDrop/Flight Radar unchanged
