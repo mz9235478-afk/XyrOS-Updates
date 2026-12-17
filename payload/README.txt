@@ -1,7 +1,16 @@
-XyrOS v2.8 - bare-metal OS for Raspberry Pi Zero WH
+XyrOS v2.9 - bare-metal OS for Raspberry Pi Zero WH
 Copy ALL files and folders (including overlays/ and firmware/) to the
 root of a FAT32 SD card. Keep XYROS.CFG / TERMINAL.TXT / PAINTn.RAW
 to keep your settings and paintings.
+New in v2.9 (bug fixes from the v2.8 hardware test):
+- XyrDrop fixed: phone downloads/uploads work again
+  (faster server start, no lost connections, correct
+  file links, last transfer shown in the app).
+- Mouse lag fixed: widgets/apps no longer redraw the
+  whole desktop several times per second; only changed
+  areas are repainted. Task Manager shows FPS.
+- Flight Radar fixed: shows the real error (HTTP/TLS/
+  timeout) and automatically tries the backup API.
 New in v2.8 (9 new features):
 - XyrDrop: send files phone/PC <-> Pi over home Wi-Fi.
   Open XyrDrop, tap Start, scan the QR code (or type the
