@@ -1,0 +1,14 @@
+XyrOS v3.1 - What's new
+New in the App Store: salinewin.exe
+- GDI effect simulator - harmless!
+  Flashing colours, melt, tunnel,
+  error boxes, just like the old
+  Salinewin GDI chaos. Simulation
+  only: nothing is deleted/changed.
+- Epilepsy warning first, then a fake
+  administrator prompt (no password).
+- Hold Esc any time to exit, or reboot
+  - everything is normal again.
+- Mouse, XyrDrop + Flight Radar stay
+  as good as in v3.
+Have fun with XyrOS v3.1!
