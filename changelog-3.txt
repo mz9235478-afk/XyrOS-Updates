@@ -1,0 +1,11 @@
+XyrOS v3 - What's new
+Bug-fix update from the v2.9 hardware test!
+- XyrDrop download fixed: tapping a file
+  no longer shows "Not shared." The file
+  name was broken inside XyrOS - now it
+  arrives correctly, APPS files too.
+- Refused files explain why and link
+  back to the file list.
+- Mouse + Flight Radar stay as good
+  as in v2.9.
+Have fun with XyrOS v3!
