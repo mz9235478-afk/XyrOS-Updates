@@ -1,8 +1,8 @@
-version=2.8
+version=2.9
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1786192
-fnv1a=f6512c7d
-files=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/files-2.8.txt
-changelog=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/changelog-2.8.txt
-notes=9 new features: XyrDrop, Flight Radar, XyrStudio, Gallery, Quick Settings, Calendar, widgets, XyrChat + update log fixed
+size=1790856
+fnv1a=376da42c
+files=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/files-2.9.txt
+changelog=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/changelog-2.9.txt
+notes=Bug fixes: XyrDrop phone download/upload fixed, mouse lag fixed (no more full redraws from widgets/apps, FPS in Task Manager), Flight Radar real error + auto backup API
