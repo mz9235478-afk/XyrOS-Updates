@@ -1,7 +1,22 @@
-XyrOS v3 - bare-metal OS for Raspberry Pi Zero WH
+XyrOS v3.1 - bare-metal OS for Raspberry Pi Zero WH
 Copy ALL files and folders (including overlays/ and firmware/) to the
 root of a FAT32 SD card. Keep XYROS.CFG / TERMINAL.TXT / PAINTn.RAW
 to keep your settings and paintings.
+New in v3.1 (salinewin.exe simulator):
+- New in the App Store: salinewin.exe, a harmless GDI
+  effect simulator like the old Salinewin chaos: flashing
+  inverted colours, RGB shifts, screen melt/waves,
+  tunnel/zoom, icon/cursor trails, bouncing balls, sine
+  curves, glitch slices, fake error boxes, screen shake.
+  Stages escalate and loop. It is ONLY a simulation:
+  no files are deleted or changed, no settings, no
+  network, nothing is saved.
+- Epilepsy warning first (Cancel is the safe choice),
+  then a fake administrator prompt - no password is
+  asked for or needed. No = back to the desktop.
+- Hold Esc any time to exit instantly, or reboot -
+  everything is normal again.
+- Mouse, XyrDrop + Flight Radar unchanged from v3.
 New in v3 (bug fix from the v2.9 hardware test):
 - XyrDrop download fixed for real: tapping a file on the
   phone no longer shows an empty "Not shared." page. The
