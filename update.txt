@@ -1,6 +1,8 @@
-version=2.7
+version=2.8
 url=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/kernel.img.b64
 encoding=base64
-size=1676760
-fnv1a=08553a46
-notes=XyrOS v2.7 - Small redesign + better Settings, cursor lines bug fixed, Clock weather, lockscreen background/time/date then click for password, Terminal back with 332 commands (echo/color/app/time/set/update + help), fullscreen no black bars, AI STOP force-stop, paintings no longer sent to AI, PNG Converter app (Paint to PNG), better Files viewer
+size=1786192
+fnv1a=f6512c7d
+files=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/files-2.8.txt
+changelog=https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/changelog-2.8.txt
+notes=9 new features: XyrDrop, Flight Radar, XyrStudio, Gallery, Quick Settings, Calendar, widgets, XyrChat + update log fixed
