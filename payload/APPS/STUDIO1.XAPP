@@ -1,0 +1,11 @@
+# Made with XyrStudio - edit me!
+name: Studio1
+title: My First App
+icon: S
+color: teal
+var clicks = 0
+text: Hello from XyrStudio!
+text: You clicked {clicks} times.
+draw circle 220 70 42 yellow
+button Click me: add clicks 1; beep; save
+button Reset: reset clicks; save

@@ -1,0 +1,20 @@
+# XyrOS Wi-Fi settings - fill in your network, save this file
+# as WIFI.TXT in the root of the SD card, put the card back
+# into the Pi and switch it on. XyrOS reads it at boot,
+# connects automatically and saves it (Settings > Wi-Fi
+# shows "Loaded from WIFI.TXT").
+#
+# Example (delete the # and use your real data):
+# ssid=FRITZ!Box 7590
+# password=MySecretPassword123
+#
+# Notes:
+# - "SSID: ..." and "Password: ..." also work, any case.
+# - Spaces in the network name are fine.
+# - WPA passwords need at least 8 characters.
+# - Leave password empty for an open network.
+# - This file stays on your SD card; anyone with the card
+#   can read the password, so keep the card safe.
+
+ssid=
+password=

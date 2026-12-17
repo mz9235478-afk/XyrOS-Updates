@@ -1,0 +1,31 @@
+# XyrOS AI Chat settings - fill in YOUR OWN API key, save
+# this file as AI.TXT in the root of the SD card, put the
+# card back into the Pi and switch it on. XyrOS reads it at
+# boot (Settings > AI Chat shows "from AI.TXT").
+#
+# provider can be: groq, gemini, openrouter, openai
+# Examples (delete the # and use your real key):
+# provider=groq
+# api_key=gsk_your_key_here
+#
+# provider=gemini
+# api_key=AIza_your_key_here
+#
+# provider=openrouter
+# api_key=sk-or-your_key_here
+#
+# Optional: max_tokens=300 (answer length, 50..2000;
+# smaller = faster, default 300)
+# Optional: model=... (empty = provider default; Groq
+# default is llama-3.1-8b-instant, and on HTTP 404 XyrOS
+# automatically tries other models)
+# Notes:
+# - "Provider:" / "api_key:" also work, any case.
+# - Never share your API key with anyone!
+# - Anyone with the SD card can read it, keep it safe.
+# - Chat history is saved in AI_CHAT.TXT on the SD card.
+
+provider=groq
+api_key=
+model=
+max_tokens=300
