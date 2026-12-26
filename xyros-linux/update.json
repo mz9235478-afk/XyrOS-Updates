@@ -1,6 +1,6 @@
 {
-  "version": "1.7",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-1.7.zip.b64",
-  "sha256": "e85c0bb5bd1f2e44c1656582447ff2a5a76f6e14ebe9a98b25bf8a5869c1e7c0",
-  "notes": "Apps no longer disappear on desktop click, clock adjusts itself automatically (NTP), update download no longer freezes the desktop, design like Michi's reference. Includes 1.6 + 1.5."
+  "version": "1.8",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-1.8.zip.b64",
+  "sha256": "350387e4ef013cea70e7ef74580fa90f9a42280d0aa7d85b0b5598ac0e4136f8",
+  "notes": "Bluetooth tab + speaker as default sound output (websites too), 121 apps/games in App Store with progress bar instead of terminal window, Start menu shows ALL installed apps. Includes 1.7 + 1.6 + 1.5."
 }
