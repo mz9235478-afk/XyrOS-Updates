@@ -1,6 +1,6 @@
 {
-  "version": "1.5",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-1.5.zip.b64",
-  "sha256": "da455e190e619aaa7841f3d3719a66da31ace9aceb1ebf064f264271a4cca75d",
-  "notes": "Browser found, desktop click keeps apps, App Store clock/dpkg fix, storage grows to whole card, ping/ip."
+  "version": "1.6",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-1.6.zip.b64",
+  "sha256": "c88489a996e6f2431194beb94906d6c6876e547dd8b2418833c91e83bd1bd80c",
+  "notes": "New design like Michi's reference: X logo, top bar, dock, Settings and App Store redesign, boot screen with loading circle. Includes all 1.5 fixes."
 }
