@@ -1,4 +1,3 @@
-# XyrOS-Linux-Updates
-Online updates for XyrOS Linux (Raspberry Pi 5).
-Settings -> Update checks update.json, downloads the ZIP, verifies SHA256, installs.
-Current version: 1.6
+# XyrOS Linux updates
+
+Update 1.7: desktop-click fix, automatic clock (NTP), updater no longer freezes, design like Michi's reference. Includes 1.6 + 1.5.
