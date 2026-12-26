@@ -1,6 +1,6 @@
 {
-  "version": "1.8",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-1.8.zip.b64",
-  "sha256": "350387e4ef013cea70e7ef74580fa90f9a42280d0aa7d85b0b5598ac0e4136f8",
-  "notes": "Bluetooth tab + speaker as default sound output (websites too), 121 apps/games in App Store with progress bar instead of terminal window, Start menu shows ALL installed apps. Includes 1.7 + 1.6 + 1.5."
+  "version": "1.9",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-1.9.zip.b64",
+  "sha256": "05a9058e9d59abbaa4706e949d8b0dfec8237e67e71ef344caee51fc29e5e1e1",
+  "notes": "Fix: 1.8 download failed on 1.7 (base64 line wrapping) - 1.9 payload has no line breaks and the updater is fixed. Includes all 1.8 features: Bluetooth tab + speaker as default sound output (websites too), 121 apps/games in App Store with progress bar instead of terminal window, Start menu shows ALL installed apps. Includes 1.7 + 1.6 + 1.5."
 }
