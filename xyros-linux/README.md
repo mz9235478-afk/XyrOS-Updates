@@ -1,3 +1,3 @@
 # XyrOS Linux updates
 
-Update 2.0: live RAM display in Settings (precise MB/percent, every 2 seconds), Task Manager in dock/Start menu + Ctrl+Shift+Esc with live CPU/memory graphs, drag apps from the app list onto the desktop (icons stay after reboot). Includes 1.9 Bluetooth speaker, 121 App Store apps/games, progress bar, all apps in Start menu.
+Update 2.1: nothing stretched anymore (wallpaper cover-crop + native monitor resolution at start, Settings -> Display), ChatGPT web app by default in the Start menu, new URL Linker app for named website shortcuts as apps/desktop icons. Includes 2.0 live RAM, Task Manager, drag apps to desktop, Bluetooth.

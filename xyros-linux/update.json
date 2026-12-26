@@ -1,6 +1,6 @@
 {
-  "version": "2.0",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-2.0.zip.b64",
-  "sha256": "812be1f37c01d103e87140b02c4e8c2149ab32c17ba4430fea015c89f2c1cbc9",
-  "notes": "Live RAM display in Settings (precise MB/percent, updates every 2 seconds - no more stuck 0.5 GB), Task Manager in dock/Start menu + Ctrl+Shift+Esc with live CPU/memory graphs and process list, drag apps from the app list onto the desktop (icons stay after reboot). Includes 1.9 Bluetooth speaker, 121 App Store apps/games, progress bar, all apps in Start menu."
+  "version": "2.1",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-2.1.zip.b64",
+  "sha256": "36e81b6836b2907c846138841f9945321ae6b68e1a37afc21757135da529bf75",
+  "notes": "Nothing stretched anymore: wallpaper fits without distortion and the native monitor resolution is set automatically at start (Settings -> Display, Auto recommended). ChatGPT web app installed by default in the Start menu (opens chatgpt.com in your browser). New URL Linker app: create named website shortcuts that appear as apps in the Start menu and on the desktop, opening in your chosen browser. Includes 2.0 live RAM, Task Manager, desktop icons, Bluetooth."
 }
