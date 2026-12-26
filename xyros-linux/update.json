@@ -1,6 +1,6 @@
 {
-  "version": "1.9",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-1.9.zip.b64",
-  "sha256": "05a9058e9d59abbaa4706e949d8b0dfec8237e67e71ef344caee51fc29e5e1e1",
-  "notes": "Fix: 1.8 download failed on 1.7 (base64 line wrapping) - 1.9 payload has no line breaks and the updater is fixed. Includes all 1.8 features: Bluetooth tab + speaker as default sound output (websites too), 121 apps/games in App Store with progress bar instead of terminal window, Start menu shows ALL installed apps. Includes 1.7 + 1.6 + 1.5."
+  "version": "2.0",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-2.0.zip.b64",
+  "sha256": "812be1f37c01d103e87140b02c4e8c2149ab32c17ba4430fea015c89f2c1cbc9",
+  "notes": "Live RAM display in Settings (precise MB/percent, updates every 2 seconds - no more stuck 0.5 GB), Task Manager in dock/Start menu + Ctrl+Shift+Esc with live CPU/memory graphs and process list, drag apps from the app list onto the desktop (icons stay after reboot). Includes 1.9 Bluetooth speaker, 121 App Store apps/games, progress bar, all apps in Start menu."
 }
