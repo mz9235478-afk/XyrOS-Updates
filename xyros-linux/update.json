@@ -1,6 +1,6 @@
 {
-  "version": "3.2",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-3.2.zip.b64",
-  "sha256": "611a62c27eefcaf5c178f3cf5fe6bbc87fe5f744514341633b4e121c99a7a382",
-  "notes": "FIRMWARE GPU: fresh Pi 5 boot files (DTB + vc4 overlays) installed on boot partition with backup, tryboot.txt removed, GPU diagnosis Pi 5 DT paths fixed, earlyoom bundled offline, GPU packages offline + auto fix, no button/terminal. RESTART Pi after install, then Settings > Performance GPU OK check. No overclock, no FPS guarantee. Includes 1.3-3.1."
+  "version": "3.3",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-3.3.zip.b64",
+  "sha256": "fbb025ae41501a764f66df47d05a232abd1ad2a8c5b49643db057b01766bfe92",
+  "notes": "GPU ROOT FIX: explicit Pi 5 overlay dtoverlay=vc4-kms-v3d-pi5,cma-256 single line (overlay_map.dtb was missing, generic overlay never enabled GPU), overlay_map.dtb shipped, all boot writes to real boot partition, Fix GPU button removed (automatic offline, no terminal), clearer diagnostics. RESTART Pi after install, then Settings > Performance photo. No overclock, no FPS guarantee. Includes 1.3-3.2."
 }
