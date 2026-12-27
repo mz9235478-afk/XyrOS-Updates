@@ -1,6 +1,6 @@
 {
-  "version": "2.9",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-2.9.zip.b64",
-  "sha256": "c0a19c0d2a482427b5d239e5243c76a2d1658d31cee9c9904e5f3eedef94feec",
-  "notes": "GPU FIX 3: modules loaded but /dev/dri EMPTY after 2.8. Every layer: config.txt section-safe [all] at end + read-back hash, both vc4-kms-v3d + vc4-kms-v3d-pi5 dtbos, GPU service wait loop + udev trigger + mknod fallback, udev dri rule, apt clock-sync first + status always + log/retry (mesa/EGL/Vulkan, raspberrypi-bootloader, linux-image-rpi-2712), depmod + initramfs update if present, LIBGL_ALWAYS_SOFTWARE=0, Flatpak --device=dri, device-tree/boot-files/apt-error diagnostics, Xorg modesetting/glamor or fbdev fallback. RESTART Pi after install. No overclock, no FPS guarantee. Includes 1.3-2.8."
+  "version": "3.0",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-3.0.zip.b64",
+  "sha256": "cc8a756b8675aca3dcf2de54aadb78df1b063514a1dae8f144ddd7081a597632",
+  "notes": "GPU SELF-FIX: Settings > Performance big Fix GPU now button, one tap, no terminal. Collects dmesg/device-tree/config/boot evidence, applies every fix (cma-256, vc4.force_hotplug=1, modprobe, udev/mknod, GPU packages with progress, Flatpak dri, groups, initramfs), writes ~/XyrOS/gpu-report.txt, verdict + exact reason in Settings. RESTART Pi after install, then Fix GPU now. No overclock, no FPS guarantee. Includes 1.3-2.9."
 }
