@@ -1,6 +1,6 @@
 {
-  "version": "3.1",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-3.1.zip.b64",
-  "sha256": "68051dcb80caf42cf80935194b5041d2f68906d4e6abda62c6e427b2d91db4db",
-  "notes": "GPU PACKAGES BUNDLED: GPU .deb packages inside the update, installed OFFLINE automatically, GPU fix runs during update - no Fix GPU click, no internet, no terminal. Fix GPU now button remains with Cancel + timeouts. RESTART Pi after install, then Settings > Performance GPU OK check. No overclock, no FPS guarantee. Includes 1.3-3.0."
+  "version": "3.2",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-3.2.zip.b64",
+  "sha256": "611a62c27eefcaf5c178f3cf5fe6bbc87fe5f744514341633b4e121c99a7a382",
+  "notes": "FIRMWARE GPU: fresh Pi 5 boot files (DTB + vc4 overlays) installed on boot partition with backup, tryboot.txt removed, GPU diagnosis Pi 5 DT paths fixed, earlyoom bundled offline, GPU packages offline + auto fix, no button/terminal. RESTART Pi after install, then Settings > Performance GPU OK check. No overclock, no FPS guarantee. Includes 1.3-3.1."
 }
