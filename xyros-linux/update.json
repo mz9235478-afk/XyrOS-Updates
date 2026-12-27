@@ -1,6 +1,6 @@
 {
-  "version": "2.6",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-2.6.zip.b64",
-  "sha256": "bbd4582579891e2d86d06cb6f32a0903b3b4d08ed4a69f15952caffacb630c6a",
-  "notes": "CORDIAL EXTREME: Minetest 21 FPS, Roblox/Cordial Lag Test ~3 FPS. New default EXTREME preset: real 640x480 game resolution (fallback 800x600/960x768, restored after, crash-safe), FRM quality 1, target FPS 30, render scale 0.4, android-tablet device profile instead of Windows PC, Xft.dpi 48 for Cordial launch only, overlays off, priority/affinity. Cordial Check panel with Vulkan device + llvmpipe software-rendering warning, diagnostics file. In Cordial Settings: Render scale 50% not 100%, Graphics optimisation Android tablet/Roblox app, Vulkan, Mailbox, 30 fps, restart Cordial; in game Graphics Manual quality 1. Minetest Potato untouched. No overclock, no FPS guarantee. Includes 1.3-2.5."
+  "version": "2.7",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-2.7.zip.b64",
+  "sha256": "adf6c2eccbecdd21e5de0ad8401f044ffa88aaa7e11eeb221e232a01f22d41da",
+  "notes": "GPU FIX: Cordial Doctor showed llvmpipe CPU Vulkan only, no /sys/class/drm (Flatpak sandbox had no GPU access, Baseplate 3.53 FPS). Fix: flatpak override --device=dri --share=ipc --socket=x11 (normal icon + Cordial Fast wrapper + Optimize), sandbox ICD path broadcom_icd.aarch64.json, config.txt vc4-kms-v3d overlay + max_framebuffers=2 (fkms/hdmi_drive removed, framebuffer lines kept, RESTART Pi required), GPU packages mesa-vulkan-drivers/libgl1-mesa-dri/mesa-utils/vulkan-tools best-effort, render+video groups, GPU verdict in Settings > Performance + diagnostics. EXTREME preset + Minetest 21 FPS untouched. No overclock, no FPS guarantee. Includes 1.3-2.6."
 }
