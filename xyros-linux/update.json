@@ -1,6 +1,6 @@
 {
-  "version": "3.3",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-3.3.zip.b64",
-  "sha256": "fbb025ae41501a764f66df47d05a232abd1ad2a8c5b49643db057b01766bfe92",
-  "notes": "GPU ROOT FIX: explicit Pi 5 overlay dtoverlay=vc4-kms-v3d-pi5,cma-256 single line (overlay_map.dtb was missing, generic overlay never enabled GPU), overlay_map.dtb shipped, all boot writes to real boot partition, Fix GPU button removed (automatic offline, no terminal), clearer diagnostics. RESTART Pi after install, then Settings > Performance photo. No overclock, no FPS guarantee. Includes 1.3-3.2."
+  "version": "3.4",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-3.4.zip.b64",
+  "sha256": "9c00f23fd64f0afaf2be62e4ad98f475c09112e703c323546a02e0a71fb25937",
+  "notes": "DESKTOP RESCUE: 3.3 woke the GPU but a forced fbdev Xorg snippet (20-xyros-gpu.conf) killed Xorg with 'Cannot run in framebuffer mode / specify busIDs' (black tty). 3.4 deletes that snippet: GPU present -> modesetting+glamor, no GPU card -> no snippet, Xorg autodetects, desktop always starts. Longer GPU wait at boot. RESTART Pi after install, then Settings > Performance photo (GPU OK or llvmpipe, /dev/dri YES/NO). No overclock, no FPS guarantee. Includes 1.3-3.3."
 }
