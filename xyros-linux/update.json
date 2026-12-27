@@ -1,6 +1,6 @@
 {
-  "version": "3.4",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-3.4.zip.b64",
-  "sha256": "9c00f23fd64f0afaf2be62e4ad98f475c09112e703c323546a02e0a71fb25937",
-  "notes": "DESKTOP RESCUE: 3.3 woke the GPU but a forced fbdev Xorg snippet (20-xyros-gpu.conf) killed Xorg with 'Cannot run in framebuffer mode / specify busIDs' (black tty). 3.4 deletes that snippet: GPU present -> modesetting+glamor, no GPU card -> no snippet, Xorg autodetects, desktop always starts. Longer GPU wait at boot. RESTART Pi after install, then Settings > Performance photo (GPU OK or llvmpipe, /dev/dri YES/NO). No overclock, no FPS guarantee. Includes 1.3-3.3."
+  "version": "3.5",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-3.5.zip.b64",
+  "sha256": "c82477dc23e3bb915c18318ba7a0bf65a06be60fadd6e262b00f6e4932701783",
+  "notes": "DISPLAY CARD: GPU was up (card0/card1/renderD128) but Xorg grabbed card0=v3d (render-only, no display) instead of card1=vc4 and died with 'Cannot run in framebuffer mode / specify busIDs' (black tty). 3.5 auto-detects the display card via connectors in /sys/class/drm and writes Option kmsdev for exactly that card, correct even if card0/card1 swap. Never a forced fbdev snippet; no display card -> desktop still starts (llvmpipe). New xyros-update command installs updates from the tty without a desktop. RESTART Pi after install, then Settings > Performance photo (GPU OK or llvmpipe, /dev/dri YES/NO). No overclock, no FPS guarantee. Includes 1.3-3.4."
 }
