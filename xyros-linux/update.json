@@ -1,6 +1,6 @@
 {
-  "version": "2.1",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-2.1.zip.b64",
-  "sha256": "36e81b6836b2907c846138841f9945321ae6b68e1a37afc21757135da529bf75",
-  "notes": "Nothing stretched anymore: wallpaper fits without distortion and the native monitor resolution is set automatically at start (Settings -> Display, Auto recommended). ChatGPT web app installed by default in the Start menu (opens chatgpt.com in your browser). New URL Linker app: create named website shortcuts that appear as apps in the Start menu and on the desktop, opening in your chosen browser. Includes 2.0 live RAM, Task Manager, desktop icons, Bluetooth."
+  "version": "2.2",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-2.2.zip.b64",
+  "sha256": "fc21c5b80281c34c7c36a41e669c2a683dd7fb9f0ced49b40c86cf5ffd5b0da2",
+  "notes": "Design closer to your photos with a real glass dock, glass top bar and Start menu. New own Package Manager (search/install/remove with progress bar, system packages protected). Files shows ALL files including hidden ones; right-click a .deb -> Install with Package Installer (new app, checks arm64, installs with dependencies). Official app icons everywhere, e.g. Minetest in Start menu, desktop and store. New mouse cursor. Boot screen with XyrOS logo + loading circle instead of the [OK] text. Includes 1.3-2.1."
 }

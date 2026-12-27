@@ -1,3 +1,3 @@
 # XyrOS Linux updates
 
-Update 2.1: nothing stretched anymore (wallpaper cover-crop + native monitor resolution at start, Settings -> Display), ChatGPT web app by default in the Start menu, new URL Linker app for named website shortcuts as apps/desktop icons. Includes 2.0 live RAM, Task Manager, drag apps to desktop, Bluetooth.
+Update 2.2: glass dock + design closer to the reference photos, own Package Manager, Files shows all files incl. hidden, right-click .deb -> Install with Package Installer, official app icons everywhere (e.g. Minetest), new mouse cursor, boot screen with logo + loading circle instead of [OK] text. Includes 1.3-2.1.
