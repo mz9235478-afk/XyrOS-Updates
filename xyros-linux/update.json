@@ -1,6 +1,6 @@
 {
-  "version": "2.5",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-2.5.zip.b64",
-  "sha256": "1f1d23e7db4aca0dcb774df2b35246c10afb6a47c1756a80c996c2d2cc2148dc",
-  "notes": "CORDIAL OPTIMIZER + FPS update: Settings > Performance Cordial Optimizer (also in start menu) with Balanced/Fast/Potato-20-FPS presets - render scale 0.75/0.6/0.5, two documented low-graphics FastFlags merged into every Cordial profile with backup+restore, Cordial Fast launcher (throughput mode, overlays off, MangoHud optional), Game Mode lowers screen resolution while gaming and restores it after (crash-safe), heavy-app close offer before launch, Cordial Doctor, Vulkan/OpenGL choice, Minetest Potato preset, diagnostics with resolution/Cordial/free RAM. System identity now XyrOS everywhere the OS controls (os-release NAME/PRETTY_NAME XyrOS 2.5, hostname xyros, ID_LIKE=debian kept for apt); in-game Linux/Android text comes from the Android Roblox client itself. 20 FPS is the target, not a promise. Includes 1.3-2.4."
+  "version": "2.6",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-2.6.zip.b64",
+  "sha256": "bbd4582579891e2d86d06cb6f32a0903b3b4d08ed4a69f15952caffacb630c6a",
+  "notes": "CORDIAL EXTREME: Minetest 21 FPS, Roblox/Cordial Lag Test ~3 FPS. New default EXTREME preset: real 640x480 game resolution (fallback 800x600/960x768, restored after, crash-safe), FRM quality 1, target FPS 30, render scale 0.4, android-tablet device profile instead of Windows PC, Xft.dpi 48 for Cordial launch only, overlays off, priority/affinity. Cordial Check panel with Vulkan device + llvmpipe software-rendering warning, diagnostics file. In Cordial Settings: Render scale 50% not 100%, Graphics optimisation Android tablet/Roblox app, Vulkan, Mailbox, 30 fps, restart Cordial; in game Graphics Manual quality 1. Minetest Potato untouched. No overclock, no FPS guarantee. Includes 1.3-2.5."
 }
