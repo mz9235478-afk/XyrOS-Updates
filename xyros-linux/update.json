@@ -1,6 +1,6 @@
 {
-  "version": "4.6",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-4.6.zip.b64",
-  "sha256": "a77e2e69884a0f22637d6d43be82c37ded9821102ed1be87bbca9185c39a1861",
-  "notes": "BOOTSCREEN FIX: firstboot service silenced (was printing first-boot setup over splash), all xyros services journal-only, loglevel=0 console=tty3, early logo splash, no boot text. Includes 1.3-4.5. RESTART Pi after install. Logs: Ctrl+Alt+F3."
+  "version": "4.7",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-4.7.zip.b64",
+  "sha256": "cf6cbb5604af8ac7e2730a1b60f50078c7ad9887790dd5a8a9d941e2df3b0790",
+  "notes": "XyrAV FIX + app menu grid/categories/search/recent/favorites, safe Crash XyrOS Test, live wallpaper clock, real photo wallpapers, dock preview, split-screen, clipboard images, screen recording, focus mode, app folders, Spotlight, widgets, screenshot timer, trash preview, USB eject, WLAN QR, playtime. Includes 1.3-4.6. RESTART Pi after install, then XyrAV > Test protection."
 }
