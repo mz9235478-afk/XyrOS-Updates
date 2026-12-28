@@ -1,6 +1,6 @@
 {
-  "version": "3.8",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-3.8.zip.b64",
-  "sha256": "76ec1282e6ad433d077c7c3e0298f5e4f372cd31ff0997c70afdf8d22473f5eb",
-  "notes": "Minetest FPS toward 80: installer unlocks cap only (fps_max 90, VSync off, windowed, backup first, graphics/worlds stay). New Settings > Performance presets Turbo 80+ (VSync off, cap 90, view 60, shaders/shadows off) and Balanced 60 (VSync on), Restore brings old settings back. 80 FPS is a goal, not a promise; a 75 Hz monitor shows max 75 pictures/s. Includes 1.3-3.7. RESTART Pi after install, start Minetest, press F5 for FPS."
+  "version": "3.9",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-3.9.zip.b64",
+  "sha256": "cf56818b0f0b75fc4008f936636f379bc7c16e2cf5e5067e5c48adf6f773c7c8",
+  "notes": "Cordial/Roblox more FPS: new TURBO 60+ preset (render scale 0.25, quality 1, FPS cap 75 for 75 Hz monitor, VSync off, CPU performance during game restored after, 80C warning, documented FastFlags only). Installer selects TURBO 60+ and refreshes Cordial Fast launcher; TURBO 40 stays selectable if too blurry. 60+ FPS is a goal, not a promise. Minetest Turbo 80+/Balanced 60 kept. Includes 1.3-3.8. RESTART Pi after install, start Cordial Fast, Play, Shift+F5 = FPS."
 }
