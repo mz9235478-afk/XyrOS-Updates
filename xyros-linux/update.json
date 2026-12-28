@@ -1,6 +1,6 @@
 {
-  "version": "4.3",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-4.3.zip.b64",
-  "sha256": "f1e5092fc7ae195bfb86236abf665337a4e897dc8a0d0ae8859a944c00fd8270",
-  "notes": "APP STORE FIX: own process (crash cannot kill desktop), lazy pages, 12-card pagination, cached icons, async installed check. Includes 1.3-4.2. RESTART Pi after install."
+  "version": "4.4",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-4.4.zip.b64",
+  "sha256": "e6ef1642c6fe6c2cc63e3d5e36fe3c90a124bae025d773f2e4e386347faa4c0b",
+  "notes": "Simple XyrAV auto-download + repeatable scan, PIN in Settings Security, modern Settings General/Gaming, Cordial auto-fast switch, dock pins, smaller cursor, better games. Includes 1.3-4.3. RESTART Pi after install."
 }
