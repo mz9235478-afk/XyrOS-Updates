@@ -1,6 +1,6 @@
 {
-  "version": "3.7",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-3.7.zip.b64",
-  "sha256": "272605bfca5dc8031adbedf12003ca7a25bab42044718ff73df26a238abaddf1",
-  "notes": "Right-click glass menu everywhere (desktop/Files/icons), clipboard Ctrl+C/V + history Ctrl+Shift+V (password fields never stored), Cordial TURBO 40 booster (render scale 0.3, quality 1, FPS cap 60, VSync off, CPU performance during game, 80C warning - 40 FPS goal, no guarantee, no overclock, resolution stays native), Settings lazy-load reliability fix, faster start. Includes 1.3-3.6. RESTART Pi after install, test right-click, Ctrl+C/V, Settings, Cordial Fast Shift+F5."
+  "version": "3.8",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-3.8.zip.b64",
+  "sha256": "76ec1282e6ad433d077c7c3e0298f5e4f372cd31ff0997c70afdf8d22473f5eb",
+  "notes": "Minetest FPS toward 80: installer unlocks cap only (fps_max 90, VSync off, windowed, backup first, graphics/worlds stay). New Settings > Performance presets Turbo 80+ (VSync off, cap 90, view 60, shaders/shadows off) and Balanced 60 (VSync on), Restore brings old settings back. 80 FPS is a goal, not a promise; a 75 Hz monitor shows max 75 pictures/s. Includes 1.3-3.7. RESTART Pi after install, start Minetest, press F5 for FPS."
 }
