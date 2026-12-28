@@ -1,6 +1,6 @@
 {
-  "version": "5.3",
-  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-5.3.zip.b64",
-  "sha256": "84bf54cffffc07370d699a51c4115a35e25c9db3d0a8ce9ebe6237db18617400",
-  "notes": "Ticker fix Yahoo Finance, VWCE.DE Vanguard FTSE All-World + IREN default, Playtime today removed. Includes 1.3-5.2. Auto-restart after update."
+  "version": "5.4",
+  "url": "https://raw.githubusercontent.com/mz9235478-afk/XyrOS-Updates/main/xyros-linux/XyrOS-Linux-Update-5.4.zip.b64",
+  "sha256": "82a1e8d985f728cee7a269d8fd52bb5f256bb6ec47b899614f5ec540349955b4",
+  "notes": "Windows-10 taskbar + start menu Power button, News panel (XyrAV/stocks/news/apps), stock desktop widget. Includes 1.3-5.3. Auto-restart after update."
 }
